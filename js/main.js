@@ -5,7 +5,6 @@ addEventListener('scroll', entete, {passive: true}); entete();
 const ouvrir = o => { menu.classList.toggle('ouvert', o); burger.setAttribute('aria-expanded', o); entete(); };
 burger.addEventListener('click', () => ouvrir(!menu.classList.contains('ouvert')));
 menu.addEventListener('click', () => ouvrir(false));
-document.querySelectorAll('details').forEach(d => d.addEventListener('toggle', () => { if (d.open) $('#vue').src = d.dataset.img; }));
 document.querySelectorAll('.fleche').forEach(b => b.addEventListener('click', () => {
   const p = $('.piste');
   p.scrollBy({left: b.dataset.dir * (p.querySelector('li').offsetWidth + 10)});
