@@ -13,7 +13,7 @@ h3,.lien,.envoyer{font-family:Italiana,serif;font-weight:400}
 .wrap{padding-inline:var(--marge)}
 .top{position:fixed;inset:0 0 auto;z-index:5;display:flex;justify-content:space-between;align-items:center;min-height:68px;padding-inline:var(--marge);background:var(--fond);box-shadow:0 2px 12px #0002;transition:background .25s}
 nav{display:flex;gap:40px}nav a{font-weight:700;text-decoration:none}nav a:hover{text-decoration:underline 2px var(--brique);text-underline-offset:8px}
-.logo{display:flex;align-items:center;gap:12px;font:400 1.6rem Italiana,serif;-webkit-text-stroke:.5px;text-decoration:none}.logo img{height:40px;width:auto}
+.logo img{height:48px;width:auto}
 .burger{display:none;font:700 1rem Manrope,sans-serif;background:none;border:1px solid;color:inherit;padding:6px 14px}
 .hero{display:grid;grid-template-columns:1.1fr .9fr;column-gap:clamp(32px,5vw,80px);align-items:end;padding-block:108px 72px}
 .intro{align-self:center}.intro p{max-width:34em}
@@ -58,3 +58,11 @@ address,form{padding:48px 24px}.fleche{display:none}.logo{font-size:1.25rem}
 .burger{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:16px;padding:24px;background:var(--fond);color:var(--noir)}
 nav.ouvert{display:flex}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.hero{position:relative;background:linear-gradient(90deg,#FCF8ECF2 0%,#FCF8ECD9 45%,#FCF8EC1F 100%),url(../images/interieur.webp) center/cover}
+.rond{position:absolute;top:88px;right:24px;z-index:1;width:164px;padding:10px;border-radius:50%;background:var(--fond);box-shadow:0 6px 24px #1A191733}
+.bouton{background:var(--brique);color:#fff;font-weight:700;font-size:1.2rem;padding:16px 32px}.bouton:hover{background:var(--noir);color:var(--creme)}
+.second{border:2px solid var(--noir);padding:14px 24px;font-weight:700;text-decoration:none;background:var(--fond)}.second:hover{background:var(--noir);color:var(--creme)}
+.appel{margin-top:20px;font-weight:400}.appel a{font-weight:700;white-space:nowrap}
+.atout{grid-template-columns:auto auto 1fr;column-gap:40px}.atout svg{width:64px;height:64px;color:var(--brique)}
+@media(max-width:800px){.atout{grid-template-columns:1fr}.logo img{height:36px}
+.hero{background:linear-gradient(#FCF8ECE8,#FCF8ECD0),url(../images/interieur.webp) center/cover}.rond{display:none}}
