@@ -30,5 +30,15 @@ $('#form')?.addEventListener('submit', async e => {
 $('.an').textContent = new Date().getFullYear();
 if ('IntersectionObserver' in window) {
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vu'); io.unobserve(e.target); } }), {threshold: .15});
-  document.querySelectorAll('.savoir h2, .savoir ul, .projets h2, .cadre, .echange > *').forEach(el => { el.classList.add('anim'); io.observe(el); });
+  document.querySelectorAll('.savoir h2, .savoir .choix, .projets h2, .cadre, .echange > *').forEach(el => { el.classList.add('anim'); io.observe(el); });
 }
+const boutons = document.querySelectorAll('.choix button');
+boutons.forEach(b => b.addEventListener('click', () => {
+  const ouvrirIci = b.getAttribute('aria-expanded') !== 'true';
+  boutons.forEach(x => {
+    const actif = x === b && ouvrirIci;
+    x.setAttribute('aria-expanded', actif);
+    document.getElementById(x.getAttribute('aria-controls')).hidden = !actif;
+  });
+  if (ouvrirIci) document.getElementById(b.getAttribute('aria-controls')).scrollIntoView({block: 'nearest'});
+}));
