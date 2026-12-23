@@ -171,16 +171,16 @@ form{background:#fff}
 .choix button[aria-expanded=true]{background:#fff}.choix button[aria-expanded=true] svg{background:var(--rose)}
 h2.wrap::after,.savoir .sous::after{content:"";display:block;width:56px;height:3px;margin-top:18px;background:var(--rose)}
 .second:hover{color:var(--rose)}::selection{background:var(--rose);color:var(--noir)}
-/* Ambiance bois, gris et rosé */
-html{background:#A89F93}
-body::before{background:linear-gradient(#9D9C9933,#9D9C9933),url(../images/fond-bois.webp) 0 0/480px}
-.top{border-bottom:0}.top::after{content:"";position:absolute;inset:100% 0 auto;height:10px;background:url(../images/chene.webp) 0 0/240px}
-.arche{background:url(../images/chene.webp) center top/300px;padding:96px 46px 0}
-.arche::before{inset:22px 22px 0;border:0;background:var(--rose)}
-.choix button,.atout,.echange,.detail,.contact{border-top:12px solid transparent;border-image:url(../images/chene.webp) 36 0 0 0 / 12px 0 0 0 repeat}
-.choix button{border-left:0;border-right:0;border-bottom:0}
+/* Mur gris, chêne clair, rosé */
+html{background:#B5B4B1}
+body::before{background:url(../images/mur.webp) 0 0/800px}
+.top{border-bottom:0}.top::after{content:"";position:absolute;inset:100% 0 auto;height:9px;background:url(../images/chene.webp) center/800px;box-shadow:0 4px 10px #0000001F}
+.arche{background:url(../images/chene-v.webp) center/cover;padding:96px 34px 0}
+.arche::before{inset:14px 14px 0;border:0;background:var(--rose);box-shadow:inset 0 2px 8px #0000001A}
+.choix button,.atout,.echange,.detail,.contact{position:relative;border:0}
+.choix button::before,.atout::before,.echange::before,.detail::before,.contact::before{content:"";position:absolute;z-index:1;inset:0 0 auto;height:8px;background:url(../images/chene.webp) center/700px}
 .choix button[aria-expanded=true]{box-shadow:inset 0 -4px 0 var(--brique)}
-.lieu,.sous,.piste b,.piste p,.appel,.intro p,.bas{color:#14130F;font-weight:400}
+.lieu,.sous,.piste b,.piste p,.appel,.intro p,.bas{color:#161512;font-weight:400}
 h2.wrap::after,.savoir .sous::after{height:4px;width:72px}
-.pied{border-color:#22212055}.second{background:var(--rose)}.second:hover{background:var(--noir)}
-@media(max-width:800px){.arche{padding:72px 34px 0}.arche::before{inset:16px 16px 0}}
+.pied{border-color:#22212040}.second{background:var(--rose)}.second:hover{background:var(--noir)}
+@media(max-width:800px){.arche{padding:72px 26px 0}.arche::before{inset:11px 11px 0}}
