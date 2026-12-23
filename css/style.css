@@ -146,3 +146,16 @@ body{background:var(--fond) url(../images/marbre.webp) 0 0/1200px}
 .sous,.piste p{font-weight:400}.piste b{color:var(--noir)}
 .piste img{box-shadow:0 12px 30px #00000024}.piste{padding-bottom:24px}
 @media(max-width:800px){.hero{background:linear-gradient(#EAEAE8F0,#EAEAE8D6),url(../images/interieur.webp) center/cover}}
+/* Marbre continu, contenus en cartes */
+html{background:#C8C8C6}body{background:none}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(#EEEDEA40,#EEEDEA40),url(../images/marbre.webp) 0 0/1200px}
+.hero,.savoir,.projets,.pied,.bas{background:none}
+.atout{margin:32px 0 0;padding:40px 32px;background:#F7F7F5;box-shadow:0 18px 44px #0000001A}
+.savoir{padding-block:112px 96px}.projets{padding-block:32px 96px}
+.arche{box-shadow:0 24px 60px #00000026}
+.echange,.contact{margin:0 var(--marge) 64px;box-shadow:0 24px 60px #00000021}
+.echange{background:#F7F7F5;padding:72px 32px}
+.contact{border:0;background:#F7F7F5}.infos{background:#ECECEA;padding:72px 56px 0}form{padding:72px 56px}
+.pied,.bas{margin-inline:var(--marge);padding-inline:0}.pied{border-block:1px solid #22212033}.bas{font-weight:400}
+.legal{background:#F7F7F5;margin:112px auto 48px;padding:56px 32px;width:calc(100% - 32px)}
+@media(max-width:800px){.hero{background:none}.atout{padding:28px 24px}.echange,.contact{margin:0 16px 40px}.echange{padding:52px 22px}.infos{padding:48px 22px 0}form{padding:44px 22px}.pied,.bas{margin-inline:16px}.savoir{padding-block:72px 56px}.projets{padding-block:24px 56px}}
