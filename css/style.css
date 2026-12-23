@@ -133,3 +133,16 @@ body{background:var(--fond) url(../images/motif.svg)}
 @keyframes rebond{50%{transform:translateY(-6px)}}
 @media(max-width:800px){.hero{background:linear-gradient(#E9E3D9F0,#E9E3D9D6),url(../images/interieur.webp) center/cover}}
 @media(prefers-reduced-motion:reduce){.detail,.detail img,.detail>div>*,.choix svg{animation:none!important}}
+/* Fond marbre gris */
+:root{--fond:#BCBCBA;--creme:#E8E8E6;--brun:#7A381F}
+body{background:var(--fond) url(../images/marbre.webp) 0 0/1200px}
+.top,.pied,.bas{background:#F5F5F3F2}
+.hero{background:linear-gradient(90deg,#EAEAE8F7,#EAEAE8DE 48%,#EAEAE82E),url(../images/interieur.webp) center/cover}
+.arche,.choix button,.detail,form{background:#F7F7F5}
+.choix button{box-shadow:0 12px 30px #0000001F;border-color:#fff}
+.choix button[aria-expanded=true]{background:#fff;border-color:var(--brique)}
+.atout,.echange{background:#F5F5F3D9}
+.infos{background:var(--creme)}
+.sous,.piste p{font-weight:400}.piste b{color:var(--noir)}
+.piste img{box-shadow:0 12px 30px #00000024}.piste{padding-bottom:24px}
+@media(max-width:800px){.hero{background:linear-gradient(#EAEAE8F0,#EAEAE8D6),url(../images/interieur.webp) center/cover}}
