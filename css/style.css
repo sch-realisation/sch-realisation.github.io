@@ -159,3 +159,15 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-grad
 .pied,.bas{margin-inline:var(--marge);padding-inline:0}.pied{border-block:1px solid #22212033}.bas{font-weight:400}
 .legal{background:#F7F7F5;margin:112px auto 48px;padding:56px 32px;width:calc(100% - 32px)}
 @media(max-width:800px){.hero{background:none}.atout{padding:28px 24px}.echange,.contact{margin:0 16px 40px}.echange{padding:52px 22px}.infos{padding:48px 22px 0}form{padding:44px 22px}.pied,.bas{margin-inline:16px}.savoir{padding-block:72px 56px}.projets{padding-block:24px 56px}}
+/* Touches rosées */
+:root{--rose:#FBF4F2}
+.top,.arche,.choix button,.atout,.echange,.detail,.infos,.legal,.fleche{background:var(--rose)}
+.top{border-bottom:2px solid #B85E3C40}nav.ouvert{background:var(--rose)}
+form{background:#fff}
+.arche::before{border-color:#B85E3C66}
+.bouton,.envoyer,.echange>a,.voir::after,.reseaux a{color:var(--rose)}
+.reseaux a{background:var(--noir)}.reseaux a:hover{background:var(--brique);border-color:var(--brique);color:var(--rose)}
+.choix svg{box-sizing:content-box;width:30px;height:30px;padding:12px;border-radius:50%;background:#fff}
+.choix button[aria-expanded=true]{background:#fff}.choix button[aria-expanded=true] svg{background:var(--rose)}
+h2.wrap::after,.savoir .sous::after{content:"";display:block;width:56px;height:3px;margin-top:18px;background:var(--rose)}
+.second:hover{color:var(--rose)}::selection{background:var(--rose);color:var(--noir)}
